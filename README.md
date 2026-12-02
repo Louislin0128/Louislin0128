@@ -54,7 +54,7 @@ How to reach me lin05191123@gmail.com/louislin.cs12@nycu.edu.tw
 ### 📈 Contribution Graph
 
 <p align="center">
-  <img width="100%" src="https://github-readme-activity-graph-gold-gamma.vercel.app/graph?username=Louislin0128&bg_color=00000000&color=E8D6B3&line=E8D6B3&point=c9d1d9&area=true&hide_border=true" alt="activity graph" />
+  <img width="100%" src="https://github-readme-activity-graph-gold-gamma.vercel.app/graph?username=Louislin&bg_color=00000000&color=E8D6B3&line=E8D6B3&point=c9d1d9&area=true&hide_border=true" alt="activity graph" />
 </p>
 
 ### 💭 Dev Quote
